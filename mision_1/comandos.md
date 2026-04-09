@@ -1,7 +1,17 @@
-git--version
-cd me sirve para navegar entre carpetas
-cd .. par devolverme entre carpetas
-git init para inicializar repositorio vacio
-git status estado en que estan mis archivos
-git add . sirve para agregar todo lo que encuentre a mi git
-git commit -m "first commit" para sellar la caja
+# comandos
+**comandos git**
+`git --version`
+`cd . "Carpetas"`
+cd .. "Atrás"
+git init "Iniciar repertorio vacio"
+git status "Estado de archivos"
+git add . "Añadir archivos a mi Git"
+git commit -m "primer commit" "Sellar caja"
+git config --global user. email "dianavila111@gmail.com"
+git config --global user.name "Git Diana"
+git restore <file> 
+git branch -M main 
+git branch 
+git push -u origin master
+git clone "Clonar repertorio disponible" 
+Set-ExecutionPolicy Unrestricted  "Para habilitar ejecución de "comandos"
